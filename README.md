@@ -1,0 +1,1 @@
+# jamf-bulk-delete
